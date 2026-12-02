@@ -1,0 +1,23 @@
+{
+  "offerId": "templates-app-minimalcove",
+  "version": "0.2.0",
+  "free": {
+    "filenames": [
+      "app-arm64-v8a-release.apk",
+      "app-armeabi-v7a-release.apk",
+      "app-x86_64-release.apk",
+      "app-release.aab",
+      "MinimalCove-ios-unsigned.zip",
+      "MinimalCove-windows-x64.zip",
+      "MinimalCove-macos-universal.zip",
+      "MinimalCove-linux-x64.tar.gz",
+      "MinimalCove-web.zip"
+    ]
+  },
+  "gated": [
+    {
+      "sku": "templates-app-minimalcove-source-usd",
+      "filename": "minimalcove-0.2.0-source.zip"
+    }
+  ]
+}
